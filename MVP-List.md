@@ -21,9 +21,9 @@ FullStackProject is an online marketplace that is primarily focused on in-person
   * Logged in users (sellers/buyers) can rate each other. 
   * Logged in users (sellers/buyers) can leave feedback for each other. 
 
-6. Search Products 
+6. **Search Products **
   * Users can search for product through text to see that products listings. 
 
-7. Production README 
+7. **Production README** 
 
 
