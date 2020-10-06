@@ -28,5 +28,35 @@
 | `created_at`   | datetime  | not null                     |
 | `updated_at`   | datetime  | not null                     |
 
-index on seller_id 
-seller_id references users 
+* index on `seller_id `
+* `seller_id` references `users` 
+
+# `bids`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id `         | integer   | not null, primary key |
+| `product_id`  | integer   | not null, foreign key |
+| `bidder_id `  | integer   | not null, foreign key |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
+
+* index on `product_id`
+* `product_id` references `products `
+* index on `bidder_id `
+* `bidder_id` references `users `
+
+# `reviews`
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id `         | integer   | not null, primary key |
+| `rating`      | integer   | not null              |
+| `feedback`    | integer   | not null              |
+| `reviewer_id` | integer   | not null, foreign key |
+| `created_at`  | datetime  | not null              |
+| `updated_at ` | datetime  | not null              |
+
+`index` on `reviewer_id`
+`reviewer_id` references `users`
+
