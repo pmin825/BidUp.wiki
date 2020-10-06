@@ -12,6 +12,7 @@ FullStackProject is an online marketplace that is primarily focused on in-person
 
 3. **Product Listings** 
   * Logged in users are able to see a list of available products
+  * Each product listing will also have individual product show page
 
 4. **Make offer/Ask question (similar to a shopping cart checkout)**
 * Logged in buyers can check to see if any of their "Offers" have been accepted.
