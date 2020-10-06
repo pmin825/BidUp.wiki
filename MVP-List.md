@@ -17,7 +17,6 @@ BidUp is an online marketplace that is primarily focused on in-person transactio
 4. **Bids/Shopping Cart**
     * Logged in buyers can submit a "Bid" on a product.
     * Logged in buyers can ask a question on a product. 
-    * Logged in buyers can check to see if any of their "Bids" have been accepted.
     * Logged in sellers can check to see if any of their posted items have any "Bids."
 
 5. **Ratings (allow sellers and buyers to rate each other, and provide feedback)**
