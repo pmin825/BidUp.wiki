@@ -1,8 +1,8 @@
-Welcome to the FullStackProject's wiki!
+Welcome to the BidUp's wiki!
 
-# FullStackProject Design Documents
+# BidUp Design Documents
 
-FullStackProject Live
+BidUp Live
 
 * MVP list
 * Schema
