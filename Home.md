@@ -4,7 +4,7 @@ Welcome to the BidUp's wiki!
 
 BidUp Live
 
-* MVP list
+* [MVP list ](https://github.com/pmin825/FullStackProject/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend routes and components
