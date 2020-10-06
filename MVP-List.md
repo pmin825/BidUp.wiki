@@ -1,6 +1,6 @@
 # MVP List 
 
-FullStackProject is an online marketplace that is primarily focused on in-person transactions. Users can either be sellers or buyers, and includes user profiles and a rating system for each user.
+BidUp is an online marketplace that is primarily focused on in-person transactions. Users can either be sellers or buyers, and includes user profiles and a rating system for each user.
 
 1. **Hosting on Heroku** 
 
@@ -14,9 +14,11 @@ FullStackProject is an online marketplace that is primarily focused on in-person
   * Logged in users are able to see a list of available products
   * Each product listing will also have individual product show page
 
-4. **Make offer/Ask question (similar to a shopping cart checkout)**
-* Logged in buyers can check to see if any of their "Offers" have been accepted.
-* Logged in sellers can check to see if any of their posted items have any "Offers."
+4. **Bids/Shopping Cart**
+  * Logged in buyers can submit a "Bid" on a product.
+  * Logged in buyers can ask a question on a product. 
+  * Logged in buyers can check to see if any of their "Bids" have been accepted.
+  * Logged in sellers can check to see if any of their posted items have any "Bids."
 
 5. **Ratings (allow sellers and buyers to rate each other, and provide feedback)**
   * Logged in users (sellers/buyers) can rate each other. 
