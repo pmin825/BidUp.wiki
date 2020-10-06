@@ -57,6 +57,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at ` | datetime  | not null              |
 
-`index` on `reviewer_id`
-`reviewer_id` references `users`
+* `index` on `reviewer_id`
+* `reviewer_id` references `users`
 
