@@ -54,7 +54,7 @@
       1: {
         id: 1,
         rating: 4,
-        feedback: ,
+        feedback: "Excellent product and great seller!",
         reviewer_id: 3,
         seller_id: 23,
       }
