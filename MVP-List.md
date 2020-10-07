@@ -2,7 +2,7 @@
 
 BidUp, an OfferUp clone, is an online marketplace that is primarily focused on in-person transactions. Users can either be sellers or buyers, and includes user profiles and a rating system for each user.
 
-1. **Hosting on Heroku** (10/12/2020) 
+1. **Hosting on Heroku** **(10/12/2020)** 
 
 2. **New account creation, login, and guest/demo login** **(10/13/2020, 2 days)**
 
