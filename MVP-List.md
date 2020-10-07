@@ -25,7 +25,7 @@ BidUp is an online marketplace that is primarily focused on in-person transactio
     * Logged in users (sellers/buyers) can leave feedback for each other. 
 
 6. **Search Products**
-    * Users can search for product through text to see that products listings. 
+    * Users can search for product through text to see that product's listings. 
 
 7. **Production README** 
 
