@@ -29,7 +29,7 @@ BidUp, an OfferUp clone, is an online marketplace that is primarily focused on i
 
 7. **Production README** **(10/20/2020, .5 days)**
 
-8. **Questions :BONUS:** 
+8. **Questions Bonus MVP** 
     * Logged in users can ask a question to the seller regarding a product listing. 
 
 
