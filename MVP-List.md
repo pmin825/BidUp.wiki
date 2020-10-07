@@ -1,6 +1,6 @@
 # MVP List 
 
-BidUp is an online marketplace that is primarily focused on in-person transactions. Users can either be sellers or buyers, and includes user profiles and a rating system for each user.
+BidUp, an OfferUp clone, is an online marketplace that is primarily focused on in-person transactions. Users can either be sellers or buyers, and includes user profiles and a rating system for each user.
 
 1. **Hosting on Heroku** (10/12/2020) 
 
