@@ -24,8 +24,8 @@ BidUp, an OfferUp clone, is an online marketplace that is primarily focused on i
     * Logged in users (sellers/buyers) can rate each other. 
     * Logged in users (sellers/buyers) can leave feedback for each other. 
 
-6. **Search Products**
-    * Users can search for product through text to see that product's listings. (10/19/2020, 1 days)
+6. **Search Products** (10/19/2020, 1 days)
+    * Users can search for product through text to see that product's listings. 
 
 7. **Production README** (10/20/2020, .5 days)
 
