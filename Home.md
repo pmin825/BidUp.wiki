@@ -8,4 +8,4 @@
 * [Schema](https://github.com/pmin825/FullStackProject/wiki/Schema)
 * [Sample State](https://github.com/pmin825/BidUp/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/pmin825/BidUp/wiki/Frontend-routes-and-components)
-* Backend routes
+* [Backend Routes](https://github.com/pmin825/BidUp/wiki/Backend-routes)
