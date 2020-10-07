@@ -1,4 +1,5 @@
-****Welcome to the BidUp's wiki!****
+# Welcome to BidUp's Wiki!
+
 
 # BidUp Design Documents
 
