@@ -7,5 +7,5 @@
 * [MVP list ](https://github.com/pmin825/FullStackProject/wiki/MVP-List)
 * [Schema](https://github.com/pmin825/FullStackProject/wiki/Schema)
 * [Sample State](https://github.com/pmin825/BidUp/wiki/Sample-State)
-* Frontend routes and components
+* [Frontend routes and components](https://github.com/pmin825/BidUp/wiki/Frontend-routes-and-components)
 * Backend routes
