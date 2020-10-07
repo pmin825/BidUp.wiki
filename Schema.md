@@ -38,6 +38,7 @@
 | `id `         | integer   | not null, primary key |
 | `product_id`  | integer   | not null, foreign key |
 | `bidder_id `  | integer   | not null, foreign key |
+| `bid_amount `  | integer   | not null |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
@@ -54,9 +55,11 @@
 | `rating`      | integer   | not null              |
 | `feedback`    | integer   | not null              |
 | `reviewer_id` | integer   | not null, foreign key |
+| `seller_id` | integer   | not null, foreign key |
 | `created_at`  | datetime  | not null              |
 | `updated_at ` | datetime  | not null              |
 
 * `index` on `reviewer_id`
 * `reviewer_id` references `users`
+* `seller_id` references `users`
 
