@@ -45,9 +45,9 @@
     bids: {
       1: {
         id: 1,
-        bid_amount: 70,
-        bidder_id: 15,
-        product_id: 3,
+        bidAmount: 70,
+        bidderId: 15,
+        productId: 3,
       }
     },
     reviews: {
@@ -55,8 +55,8 @@
         id: 1,
         rating: 4,
         feedback: "Excellent product and great seller!",
-        reviewer_id: 3,
-        seller_id: 23,
+        reviewerId: 3,
+        sellerId: 23,
       }
     }
   },
