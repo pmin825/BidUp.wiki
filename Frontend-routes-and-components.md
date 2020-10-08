@@ -10,10 +10,10 @@
   * SearchForm 
 * /profile/:userId
   * ProfileComponent
-* /item/:productId
+* /product/:productId
   * ProductIndex
     * ProductIndexItem
-* /item/:productId/edit
+* /product/:productId/edit
   * ProductForm
 * /selling
   * BidIndex
