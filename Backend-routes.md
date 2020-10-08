@@ -8,7 +8,8 @@
 
 ### users
 
-* GET /api/users - returns the user information of products currently for sale or bid. 
+* GET /api/users/ - retrieves all users for the search feature to look for user
+* GET /api/users/:id - returns the user information of products currently for sale or bid. 
 * POST /api/users - sign up 
 
 ### session
