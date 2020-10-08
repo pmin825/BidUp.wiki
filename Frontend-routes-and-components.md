@@ -1,7 +1,7 @@
 # Frontend Routes
 
 * /
-  * Splash
+  * ProductIndex
 * /login 
   * SessionForm
 * /signup
@@ -11,13 +11,16 @@
 * /profile/:userId
   * ProfileComponent
 * /item/:productId
-  * ProductIndexItem
+  * ProductIndex
+    * ProductIndexItem
 * /item/:productId/edit
   * ProductForm
 * /selling
-  * ProductIndex
+  * BidIndex
+    * BidIndexItem
 * /buying
-  * ProductIndex 
+  * BidIndex 
+    * BidIndexItem
 * /sell
   * ProductForm
 
