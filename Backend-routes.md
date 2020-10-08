@@ -31,7 +31,7 @@
 
 ### reviews 
 
-* POST /api/users/:seller_id - submit a rating and leave a review. 
+* POST /api/users/:seller_id - submit a rating and leave a review
 
 
 
